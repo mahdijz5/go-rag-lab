@@ -63,7 +63,7 @@ func main() {
 	}
 
 	// 4. Chunk text with safe sliding windows (Chunk Size: 1000, Overlap: 200)
-	chunks := splitDocuments(documents, 1000, 200)
+	chunks := splitDocuments(documents, 200, 20)
 
 	// 5. Build vector point payload and execute a batch upsert
 	fmt.Printf("\nProcessing and ingesting %d text chunks...\n", len(chunks))
